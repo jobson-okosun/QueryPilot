@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --qp-canvas: #000000;
+  --qp-surface: #0a0a0a;
+  --qp-border: rgba(255, 255, 255, 0.10);
+  --qp-purple: #7940d5;
+  --qp-purple-hover: #6428c3;
+  --qp-lime: #c6ff34;
+}
+
+html,
+body {
+  background-color: var(--qp-canvas);
+  color: #ffffff;
+  font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+::selection {
+  background-color: #c6ff34;
+  color: #000000;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}

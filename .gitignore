@@ -1,0 +1,8 @@
+node_modules
+dist
+public/sql-wasm.wasm
+.env
+.env.local
+.vercel
+*.log
+
